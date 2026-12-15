@@ -1,7 +1,7 @@
 model: "deepseek/deepseek-v4.1-flash-uncensored"
 label:
-  en_US: "DeepSeek V4.1 Flash Uncensored"
-  zh_Hans: "DeepSeek V4.1 Flash Uncensored"
+  en_US: "DeepSeek V4.1 Flash 1214 Uncensored"
+  zh_Hans: "DeepSeek V4.1 Flash 1214 Uncensored"
 model_type: llm
 features:
   - agent-thought
@@ -22,7 +22,7 @@ parameter_rules:
     use_template: max_tokens
     default: 8192
     min: 1
-    max: 130000
+    max: 131072
   - name: response_format
     label:
       en_US: Response Format
@@ -40,8 +40,8 @@ parameter_rules:
   - name: json_schema
     use_template: json_schema
 pricing:
-  input: "0.260000"
-  output: "1.000000"
+  input: "0.240000"
+  output: "0.900000"
   unit: "0.000001"
   currency: "USD"
 deprecated: false

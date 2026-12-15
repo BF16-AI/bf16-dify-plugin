@@ -6,10 +6,12 @@ Official Dify model provider plugin for [bf16.ai](https://bf16.ai), providing Op
 
 | Model ID | Context | Max Output | Multimodal | Capabilities |
 | --- | --- | --- | --- | --- |
-| `zai-org/glm-5.3-uncensored` | 1M | 131,072 | Text | Tool calling, structured output, reasoning |
-| `deepseek/deepseek-v4.1-flash-uncensored` | 1M | 130,000 | Text + Vision | Tool calling, structured output, reasoning |
-| `deepseek/deepseek-v4.1-flash-uncensored-fast` | 1M | 130,000 | Text + Vision | Tool calling, structured output, reasoning |
+| `deepseek/deepseek-v4.1-flash-uncensored` (1214) | 1M | 131,072 | Text + Vision | Native parallel tool calling, structured output, reasoning |
+| `deepseek/deepseek-v4.1-flash-uncensored-fast` | 1M | 131,072 | Text + Vision | Tool calling, structured output, reasoning |
+| `bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw` | 1M | 65,536 | Text + Vision | Tool calling, structured output, reasoning |
+| `qwen/qwen4-35b-a3b-uncensored` | 1M | 131,072 | Text + Vision | Budget subagents, tool calling, structured output, reasoning |
 | `zai-org/glm-5.3-flash-uncensored` | 1M | 131,072 | Text + Vision | Tool calling, structured output, reasoning |
+| `zai-org/glm-5.3-uncensored` | 1M | 131,072 | Text | Tool calling, structured output, reasoning |
 | `moonshotai/kimi-k3.1-pro-uncensored` | 1M | 131,072 | Text + Vision | Tool calling, structured output, reasoning |
 
 ## Configuration
@@ -20,7 +22,7 @@ Official Dify model provider plugin for [bf16.ai](https://bf16.ai), providing Op
 
 ## Usage
 
-1. After saving your API key in **Settings -> Model Provider -> bf16.ai**, select any bf16.ai model (such as `deepseek/deepseek-v4.1-flash-uncensored-fast` for low-latency agent loops or `moonshotai/kimi-k3.1-pro-uncensored` for complex reasoning) in your Dify **Chatflow**, **Workflow**, or **Agent** LLM node.
+1. After saving your API key in **Settings -> Model Provider -> bf16.ai**, select any bf16.ai model (such as `deepseek/deepseek-v4.1-flash-uncensored` for frontier 1214 agent loops or `qwen/qwen4-35b-a3b-uncensored` for ultra-low-cost subagents) in your Dify **Chatflow**, **Workflow**, or **Agent** LLM node.
 2. Adjust parameters such as temperature, max tokens, structured JSON output, and tool calling directly from the Dify model configuration panel.
 3. All inference requests default to strict zero data retention (ZDR) and support up to 1M input context tokens.
 
