@@ -1,7 +1,7 @@
 model: "deepseek/deepseek-v4.1-flash-uncensored-fast"
 label:
-  en_US: "DeepSeek V4.1 Flash Uncensored Fast"
-  zh_Hans: "DeepSeek V4.1 Flash Uncensored Fast"
+  en_US: "DeepSeek V4.1 Flash 1214 Fast (Uncensored)"
+  zh_Hans: "DeepSeek V4.1 Flash 1214 Fast (Uncensored)"
 model_type: llm
 features:
   - agent-thought

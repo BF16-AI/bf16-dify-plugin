@@ -7,8 +7,7 @@
 | 模型 ID | 上下文窗口 | 最大输出 | 模态 | 核心能力 |
 | --- | --- | --- | --- | --- |
 | `deepseek/deepseek-v4.1-flash-uncensored` (1214) | 1M | 131,072 | 文本 + 视觉 | 原生并行工具调用、结构化输出、推理 |
-| `deepseek/deepseek-v4.1-flash-uncensored-fast` | 1M | 131,072 | 文本 + 视觉 | 工具调用、结构化输出、推理 |
-| `bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw` | 1M | 65,536 | 文本 + 视觉 | 工具调用、结构化输出、推理 |
+| `deepseek/deepseek-v4.1-flash-uncensored-fast` (1214 Fast) | 1M | 131,072 | 文本 + 视觉 | ~200+ tok/s（1214 同款权重约 3 倍解码提速）、原生并行工具调用、结构化输出、推理 |
 | `qwen/qwen4-35b-a3b-uncensored` | 1M | 131,072 | 文本 + 视觉 | 高性价比子代理、工具调用、结构化输出、推理 |
 | `zai-org/glm-5.3-flash-uncensored` | 1M | 131,072 | 文本 + 视觉 | 工具调用、结构化输出、推理 |
 | `zai-org/glm-5.3-uncensored` | 1M | 131,072 | 文本 | 工具调用、结构化输出、推理 |

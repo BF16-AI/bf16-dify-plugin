@@ -7,8 +7,7 @@ Official Dify model provider plugin for [bf16.ai](https://bf16.ai), providing Op
 | Model ID | Context | Max Output | Multimodal | Capabilities |
 | --- | --- | --- | --- | --- |
 | `deepseek/deepseek-v4.1-flash-uncensored` (1214) | 1M | 131,072 | Text + Vision | Native parallel tool calling, structured output, reasoning |
-| `deepseek/deepseek-v4.1-flash-uncensored-fast` | 1M | 131,072 | Text + Vision | Tool calling, structured output, reasoning |
-| `bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw` | 1M | 65,536 | Text + Vision | Tool calling, structured output, reasoning |
+| `deepseek/deepseek-v4.1-flash-uncensored-fast` (1214 Fast) | 1M | 131,072 | Text + Vision | ~200+ tok/s (~3× faster decode on 1214 weights), native parallel tool calling, structured output, reasoning |
 | `qwen/qwen4-35b-a3b-uncensored` | 1M | 131,072 | Text + Vision | Budget subagents, tool calling, structured output, reasoning |
 | `zai-org/glm-5.3-flash-uncensored` | 1M | 131,072 | Text + Vision | Tool calling, structured output, reasoning |
 | `zai-org/glm-5.3-uncensored` | 1M | 131,072 | Text | Tool calling, structured output, reasoning |
