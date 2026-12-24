@@ -11,6 +11,7 @@ Official Dify model provider plugin for [bf16.ai](https://bf16.ai), providing Op
 | `qwen/qwen4-35b-a3b-uncensored` | 1M | 131,072 | Text + Vision | Budget subagents, tool calling, structured output, reasoning |
 | `zai-org/glm-5.3-flash-uncensored` | 1M | 131,072 | Text + Vision | Tool calling, structured output, reasoning |
 | `zai-org/glm-5.3-uncensored` | 1M | 131,072 | Text | Tool calling, structured output, reasoning |
+| `zai-org/glm-5.4-uncensored` | 1M | 131,072 | Text + Vision | Tool calling, structured output, reasoning; slower output than GLM-5.3 |
 | `moonshotai/kimi-k3.1-pro-uncensored` | 1M | 131,072 | Text + Vision | Tool calling, structured output, reasoning |
 
 ## Configuration

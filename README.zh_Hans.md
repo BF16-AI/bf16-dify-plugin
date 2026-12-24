@@ -11,6 +11,7 @@
 | `qwen/qwen4-35b-a3b-uncensored` | 1M | 131,072 | 文本 + 视觉 | 高性价比子代理、工具调用、结构化输出、推理 |
 | `zai-org/glm-5.3-flash-uncensored` | 1M | 131,072 | 文本 + 视觉 | 工具调用、结构化输出、推理 |
 | `zai-org/glm-5.3-uncensored` | 1M | 131,072 | 文本 | 工具调用、结构化输出、推理 |
+| `zai-org/glm-5.4-uncensored` | 1M | 131,072 | 文本 + 视觉 | 工具调用、结构化输出、推理；输出比 GLM-5.3 慢 |
 | `moonshotai/kimi-k3.1-pro-uncensored` | 1M | 131,072 | 文本 + 视觉 | 工具调用、结构化输出、推理 |
 
 ## 配置方式
