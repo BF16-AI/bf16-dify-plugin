@@ -14,6 +14,15 @@
 | `zai-org/glm-5.4-uncensored` | 1M | 131,072 | 文本 + 视觉 | 工具调用、结构化输出、推理；输出比 GLM-5.3 慢 |
 | `moonshotai/kimi-k3.1-pro-uncensored` | 1M | 131,072 | 文本 + 视觉 | 工具调用、结构化输出、推理 |
 
+## DeepSeek 1214 计费
+
+每百万 token 的美元单价，依次为未缓存输入、缓存读取和输出。
+
+- 标准版 `deepseek/deepseek-v4.1-flash-uncensored` 为 $0.0765 / $0.030 / $0.342。
+- Fast `deepseek/deepseek-v4.1-flash-uncensored-fast` 为 $0.108 / $0.050 / $0.405。
+
+Dify 按模型元数据中的输入、输出单价估算费用，可能把缓存命中部分也按未缓存输入计算。请在[用量明细](https://bf16.ai/zh-CN/dashboard/usage)核对实际命中量与扣费。
+
 ## 配置方式
 
 1. 在 [bf16.ai 开发者控制台](https://bf16.ai/dashboard/keys) 创建 API Key。

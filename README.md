@@ -14,6 +14,15 @@ Official Dify model provider plugin for [bf16.ai](https://bf16.ai), providing Op
 | `zai-org/glm-5.4-uncensored` | 1M | 131,072 | Text + Vision | Tool calling, structured output, reasoning; slower output than GLM-5.3 |
 | `moonshotai/kimi-k3.1-pro-uncensored` | 1M | 131,072 | Text + Vision | Tool calling, structured output, reasoning |
 
+## DeepSeek 1214 rates
+
+USD per million tokens, in order of uncached input, cache reads and output.
+
+- Standard `deepseek/deepseek-v4.1-flash-uncensored` — $0.0765 / $0.030 / $0.342.
+- Fast `deepseek/deepseek-v4.1-flash-uncensored-fast` — $0.108 / $0.050 / $0.405.
+
+Dify uses the input and output rates in model metadata for estimates. Its estimate may treat cached tokens as uncached. Check [usage](https://bf16.ai/dashboard/usage) for the actual cache split and charges.
+
 ## Configuration
 
 1. Create an API key in the [bf16.ai Developer Console](https://bf16.ai/dashboard/keys).
